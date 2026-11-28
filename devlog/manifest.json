@@ -47,6 +47,14 @@
       "author": "Nolan Willis",
       "image": "assets/devlog_6/devlog_6.jpg",
       "summary": "The boring platforms are gone."
+    },
+    {
+      "slug": "devlog_7",
+      "title": "Dev Log #7: The UI Manager and Save System",
+      "date": "November 28, 2026",
+      "author": "Nolan Willis",
+      "image": "assets/devlog_7/devlog_7.jpg",
+      "summary": "You can now save your progress."
     }
   ]
 }

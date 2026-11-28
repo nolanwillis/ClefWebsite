@@ -6,7 +6,7 @@ One of the things I really like about Ori and the Blind Forest games is their te
 
 The current list is tentative, only part of a biome would be built for a vertical slice:  
 - Ivory Catacombs: classical, a gothic musical conservatory, tile-based. 
-- Rust-string woods: folk/country, an autumn-hued forest, polygon-based.
+- Rust-string Woods: folk/country, an autumn-hued forest, polygon-based.
 - Weeping Delta: blues, a flooded shantytown/marsh, polygon-based.
 - Brass Labyrinth: jazz, a dark, 1920’s noir city district, tile-based. 
 - Decibel Foundries: rock, a jagged volcanic crater, polygon-based. 
