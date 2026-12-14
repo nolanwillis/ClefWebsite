@@ -55,6 +55,14 @@
       "author": "Nolan Willis",
       "image": "assets/devlog_7/devlog_7.jpg",
       "summary": "You can now save your progress."
+    },
+    {
+      "slug": "devlog_8",
+      "title": "Dev Log #8: Abilities and Effects",
+      "date": "December 14, 2026",
+      "author": "Nolan Willis",
+      "image": "assets/devlog_8/devlog_8.jpg",
+      "summary": "Trying to make combat fun."
     }
   ]
 }
